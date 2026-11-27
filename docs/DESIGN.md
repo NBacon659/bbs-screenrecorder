@@ -931,9 +931,10 @@ Each with what would settle it.
 
 ## 11. Build order
 
-Each step is small, ends in something checkable, and leaves the app working. A
-build session takes one step, builds it, runs its success check, and stops for the
-owner. The owner runs git.
+Each step is small, ends in something checkable, and leaves the app working. The
+steps are grouped into seven sprints in `docs/SCHEDULE.md`. A build session takes
+one sprint, builds its steps in order, runs each step's success check, and stops
+for the owner's demo. The owner runs git.
 
 Why this order:
 
